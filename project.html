@@ -1,0 +1,362 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MAHARAJA COLLEGE</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f6f9;
+}
+
+header{
+    background:#0d47a1;
+    color:white;
+    padding:15px 50px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:24px;
+    font-weight:bold;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:20px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+}
+
+.hero{
+    height:80vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),
+    url('https://images.unsplash.com/photo-1562774053-701939374585');
+    background-size:cover;
+    color:white;
+}
+
+.hero h1{
+    font-size:48px;
+}
+
+.hero p{
+    margin-top:15px;
+    font-size:20px;
+}
+
+.btn{
+    margin-top:20px;
+    padding:12px 25px;
+    background:#ff9800;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+section{
+    padding:60px 50px;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:30px;
+    color:#0d47a1;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 2px 10px rgba(0,0,0,.1);
+    text-align:center;
+}
+
+.card h3{
+    color:#0d47a1;
+    margin-bottom:10px;
+}
+
+.portal-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:20px;
+}
+
+.portal{
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 2px 10px rgba(0,0,0,.1);
+}
+
+footer{
+    background:#0d47a1;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+.login-form{
+    max-width:400px;
+    margin:auto;
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 2px 10px rgba(0,0,0,.1);
+}
+
+input{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    background:#0d47a1;
+    color:white;
+    border:none;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <div class="logo">MAHARAJA COLLEGE</div>
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#admissions">Admissions</a></li>
+            <li><a href="#student">Student Portal</a></li>
+            <li><a href="#faculty">Faculty Portal</a></li>
+            <li><a href="#admin">Administration</a></li>
+            <li><a href="#library">Library</a></li>
+            <li><a href="#placements">Placements</a></li>
+            <li><a href="#events">Events</a></li>
+            <li><a href="#notice">Notice Board</a></li>
+            <li><a href="#reports">Reports</a></li>
+            <li><a href="#support">Support</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="#login">Login</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <h1>Welcome to MAHARAJA COLLEGE</h1>
+    <p>Manage Students, Faculty, Courses, Exams and More</p>
+    <button class="btn">Explore System</button>
+</section>
+
+<section id="about">
+    <h2 class="section-title">About Us</h2>
+    <p align="center">
+        Integrated platform for managing academic and administrative activities.
+    </p>
+</section>
+
+<section id="admissions">
+    <h2 class="section-title">Admissions</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Apply Online</h3>
+            <p>Submit admission applications.</p>
+        </div>
+        <div class="card">
+            <h3>Eligibility</h3>
+            <p>Check admission requirements.</p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2 class="section-title">Core Modules</h2>
+
+    <div class="cards">
+        <div class="card"><h3>Users</h3></div>
+        <div class="card"><h3>Students</h3></div>
+        <div class="card"><h3>Faculty</h3></div>
+        <div class="card"><h3>Departments</h3></div>
+        <div class="card"><h3>Courses</h3></div>
+        <div class="card"><h3>Subjects</h3></div>
+        <div class="card"><h3>Attendance</h3></div>
+        <div class="card"><h3>Assignments</h3></div>
+        <div class="card"><h3>Examinations</h3></div>
+        <div class="card"><h3>Results</h3></div>
+        <div class="card"><h3>Fees</h3></div>
+        <div class="card"><h3>Library</h3></div>
+        <div class="card"><h3>Hostel</h3></div>
+        <div class="card"><h3>Transport</h3></div>
+        <div class="card"><h3>Placements</h3></div>
+        <div class="card"><h3>Notifications</h3></div>
+        <div class="card"><h3>Reports</h3></div>
+    </div>
+</section>
+
+<section id="student">
+    <h2 class="section-title">Student Portal</h2>
+    <div class="portal">
+        <ul>
+            <li>Attendance Tracking</li>
+            <li>Assignments</li>
+            <li>Exam Results</li>
+            <li>Fee Payments</li>
+        </ul>
+    </div>
+</section>
+
+<section id="faculty">
+    <h2 class="section-title">Faculty Portal</h2>
+    <div class="portal">
+        <ul>
+            <li>Manage Attendance</li>
+            <li>Upload Assignments</li>
+            <li>Grade Students</li>
+            <li>Exam Management</li>
+        </ul>
+    </div>
+</section>
+
+<section id="admin">
+    <h2 class="section-title">Administration</h2>
+    <div class="portal">
+        <ul>
+            <li>Student Management</li>
+            <li>Faculty Management</li>
+            <li>Department Management</li>
+            <li>Reports & Analytics</li>
+        </ul>
+    </div>
+</section>
+
+<section id="library">
+    <h2 class="section-title">Library</h2>
+    <p align="center">Book Management and Digital Resources.</p>
+</section>
+
+<section id="placements">
+    <h2 class="section-title">Placements</h2>
+    <p align="center">Campus Recruitment and Placement Activities.</p>
+</section>
+
+<section id="events">
+    <h2 class="section-title">Events</h2>
+    <p align="center">Workshops, Seminars and Cultural Programs.</p>
+</section>
+
+<section id="notice">
+    <h2 class="section-title">Notice Board</h2>
+    <div class="card">
+        Latest Academic and Administrative Notices.
+    </div>
+</section>
+
+<section id="reports">
+    <h2 class="section-title">Reports</h2>
+    <p align="center">Attendance, Performance and Financial Reports.</p>
+</section>
+
+<section id="support">
+    <h2 class="section-title">Support</h2>
+    <p align="center">Help Desk and Technical Support.</p>
+</section>
+
+<section id="contact">
+    <h2 class="section-title">Contact Us</h2>
+    <p align="center">
+        Email: MAHARAJA@college.edu<br>
+        Phone: +91 12345 67890
+    </p>
+</section>
+
+<section id="login">
+    <h2 class="section-title">Login</h2>
+
+    <div class="login-form">
+        <input type="text" placeholder="Username">
+        <input type="password" placeholder="Password">
+        <button onclick="login()">Login</button>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 College Management System | All Rights Reserved</p>
+</footer>
+
+<script>
+const BACKEND_URL = "http://localhost:5000/api";
+
+async function login() {
+    // 1. Grab input values from the HTML inputs
+    const inputs = document.querySelectorAll('#login .login-form input');
+    const username = inputs[0].value;
+    const password = inputs[1].value;
+
+    if (!username || !password) {
+        alert("Please enter both username and password.");
+        return;
+    }
+
+    try {
+        // 2. Send POST request to Node.js backend
+        const response = await fetch(`${BACKEND_URL}/login`, {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json'
+            },
+            body: JSON.stringify({ username, password })
+        });
+
+        const data = await response.json();
+
+        if (data.success) {
+            alert(`Welcome back, ${data.user.username}! Role: ${data.user.role.toUpperCase()}`);
+            
+            // Store user session info temporarily
+            sessionStorage.setItem('user', JSON.stringify(data.user));
+            // Redirect or scroll user directly to their respective portal view
+            window.location.hash = `#${data.user.role}`;
+        } else {
+            alert("Error: " + data.message);
+        }
+
+    } catch (error) {
+        console.error("Connection Error:", error);
+        alert("Could not connect to the backend server. Make sure your Express app is running.");
+    }
+}
+</script>
+
+</body>
+</html>
+```
